@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="calculator-container">
+        <header>
+            <h1>🧮 Scientific Calculator</h1>
+        </header>
+        <div class="display-screen">
+            <div id="expression" class="expression-line"></div>
+            <div id="result" class="result-line">0</div>
+        </div>
+        <div class="keypad">
+            <!-- Row 1: Scientific Functions -->
+            <button class="btn btn-sci" data-action="sin">sin</button>
+            <button class="btn btn-sci" data-action="cos">cos</button>
+            <button class="btn btn-sci" data-action="tan">tan</button>
+            <button class="btn btn-sci" data-action="sqrt">√</button>
+            
+            <!-- Row 2: Scientific Functions & Clear -->
+            <button class="btn btn-sci" data-action="log">log</button>
+            <button class="btn btn-sci" data-action="ln">ln</button>
+            <button class="btn btn-sci" data-action="power">x^y</button>
+            <button class="btn btn-clear" data-action="clear">AC</button>
+            
+            <!-- Row 3: Numbers & Basic Operators -->
+            <button class="btn btn-num" data-action="digit">7</button>
+            <button class="btn btn-num" data-action="digit">8</button>
+            <button class="btn btn-num" data-action="digit">9</button>
+            <button class="btn btn-op" data-action="operator">/</button>
+            
+            <!-- Row 4 -->
+            <button class="btn btn-num" data-action="digit">4</button>
+            <button class="btn btn-num" data-action="digit">5</button>
+            <button class="btn btn-num" data-action="digit">6</button>
+            <button class="btn btn-op" data-action="operator">*</button>
+            
+            <!-- Row 5 -->
+            <button class="btn btn-num" data-action="digit">1</button>
+            <button class="btn btn-num" data-action="digit">2</button>
+            <button class="btn btn-num" data-action="digit">3</button>
+            <button class="btn btn-op" data-action="operator">-</button>
+            
+            <!-- Row 6 -->
+            <button class="btn btn-num" data-action="digit">0</button>
+            <button class="btn btn-num" data-action="decimal">.</button>
+            <button class="btn btn-equals" data-action="equals">=</button>
+            <button class="btn btn-op" data-action="operator">+</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

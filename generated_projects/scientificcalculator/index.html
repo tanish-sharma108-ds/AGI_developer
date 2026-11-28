@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="calculator">
+        <!-- Primary display -->
+        <input type="text" id="display" readonly>
+
+        <!-- Secondary display (memory status / errors) -->
+        <div id="secondary-display"></div>
+
+        <!-- Button grid -->
+        <div id="button-grid">
+            <!-- Row 1 -->
+            <button id="btn-mc">MC</button>
+            <button id="btn-mr">MR</button>
+            <button id="btn-mplus">M+</button>
+            <button id="btn-mminus">M-</button>
+            <button id="btn-backspace">←</button>
+            <button id="btn-clear">C</button>
+
+            <!-- Row 2 -->
+            <button id="btn-sin">sin</button>
+            <button id="btn-cos">cos</button>
+            <button id="btn-tan">tan</button>
+            <button id="btn-arcsin">asin</button>
+            <button id="btn-arccos">acos</button>
+            <button id="btn-arctan">atan</button>
+
+            <!-- Row 3 -->
+            <button id="btn-log">log</button>
+            <button id="btn-ln">ln</button>
+            <button id="btn-sqrt">√</button>
+            <button id="btn-factorial">x!</button>
+            <button id="btn-open-parenthesis">(</button>
+            <button id="btn-close-parenthesis">)</button>
+
+            <!-- Row 4 -->
+            <button id="btn-7">7</button>
+            <button id="btn-8">8</button>
+            <button id="btn-9">9</button>
+            <button id="btn-divide">÷</button>
+            <button id="btn-power">^</button>
+            <button id="btn-keyboard-toggle">⌨</button>
+
+            <!-- Row 5 -->
+            <button id="btn-4">4</button>
+            <button id="btn-5">5</button>
+            <button id="btn-6">6</button>
+            <button id="btn-multiply">×</button>
+            <button id="btn-subtract">-</button>
+            <button id="btn-add">+</button>
+
+            <!-- Row 6 -->
+            <button id="btn-1">1</button>
+            <button id="btn-2">2</button>
+            <button id="btn-3">3</button>
+            <button id="btn-decimal">.</button>
+            <button id="btn-equals">=</button>
+
+            <!-- Row 7 -->
+            <button id="btn-0" style="grid-column: span 2;">0</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

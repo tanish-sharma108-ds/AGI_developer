@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanish Sharma | Data Scientist Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav id="nav-bar">
+            <div class="logo">⚡ Tanish Sharma</div>
+            <ul>
+                <li><a href="#hero">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#project-showcase">Projects</a></li>
+                <li><a href="#contact-form">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <span class="greeting">Hello World 👋 I'm</span>
+                <h1>Tanish Sharma</h1>
+                <h2> AI Developer</h2>
+                <p>Passionate about data science</p>
+                <div class="hero-btns">
+                    <a href="#project-showcase" class="btn primary">View My Work</a>
+                    <a href="#contact-form" class="btn secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2>Skills & Technologies</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">AI</span>
+                <span class="skill-tag">Machine Learning</span>
+                <span class="skill-tag">Deep Learning</span>
+                <span class="skill-tag">Mathematics</span>
+                <span class="skill-tag">FastAPI</span>
+                <span class="skill-tag">LangChain & LangGraph</span>
+                <span class="skill-tag">PostgreSQL / SQLite</span>
+                <span class="skill-tag">Git & GitHub</span>
+            </div>
+        </section>
+
+        <section id="project-showcase" class="projects-section">
+            <h2>Featured Projects</h2>
+            <div id="projects-list" class="projects-grid">
+                <!-- Dynamically loaded from projects.json -->
+            </div>
+        </section>
+
+        <section id="contact-form" class="contact-section">
+            <h2>Let's Connect</h2>
+            <p>Have a question or want to work together? Send me a message!</p>
+            <form id="contact-form-el" class="contact-card">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Your Message..." required></textarea>
+                </div>
+                <button type="submit" class="btn primary">Send Message</button>
+                <div id="form-status" class="status-msg"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Tanish Sharma. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

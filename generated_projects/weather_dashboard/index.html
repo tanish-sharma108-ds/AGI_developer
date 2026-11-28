@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Header with theme toggle -->
+    <header>
+      <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </header>
+
+    <!-- Search area -->
+    <section id="search-area">
+      <input type="text" id="search-input" placeholder="Enter city" />
+      <button id="search-button">Search</button>
+      <div id="error-message" role="alert"></div>
+    </section>
+
+    <!-- Current weather -->
+    <section id="current-weather"></section>
+
+    <!-- 5‑day forecast -->
+    <section id="forecast" class="forecast-grid"></section>
+
+    <!-- Recent searches -->
+    <footer>
+      <ul id="recent-searches"></ul>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

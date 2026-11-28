@@ -1,0 +1,150 @@
+/* -------------------------------------------------
+   Root variables – colors, spacing, fonts
+   ------------------------------------------------- */
+:root {
+    /* Colors */
+    --color-bg: #f0f4f8;
+    --color-calculator-bg: #ffffff;
+    --color-primary-text: #212529;
+    --color-secondary-text: #6c757d;
+    --color-error: #dc3545;
+    --color-memory: #28a745;
+    --color-button-bg: #e9ecef;
+    --color-button-text: #212529;
+    --color-operator-bg: #ffcd38;
+    --color-operator-text: #212529;
+    --color-equals-bg: #4caf50;
+    --color-equals-text: #ffffff;
+    --color-clear-bg: #ff6b6b;
+    --color-clear-text: #ffffff;
+    --color-focus: #3b82f6;
+
+    /* Sizing */
+    --font-size-display: 2rem;
+    --font-size-secondary: 0.9rem;
+    --font-size-button: 1.2rem;
+    --spacing: 8px;
+    --border-radius: 8px;
+    --max-width-calculator: 420px;
+}
+
+/* -------------------------------------------------
+   Calculator container
+   ------------------------------------------------- */
+#calculator {
+    max-width: var(--max-width-calculator);
+    margin: 2rem auto;
+    padding: var(--spacing);
+    background: var(--color-calculator-bg);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* -------------------------------------------------
+   Primary display
+   ------------------------------------------------- */
+#display {
+    width: 100%;
+    padding: calc(var(--spacing) * 1.5);
+    font-size: var(--font-size-display);
+    text-align: right;
+    border: none;
+    border-radius: var(--border-radius);
+    background: var(--color-bg);
+    color: var(--color-primary-text);
+    box-sizing: border-box;
+}
+
+/* -------------------------------------------------
+   Secondary display (errors / memory)
+   ------------------------------------------------- */
+#secondary-display {
+    margin-top: var(--spacing);
+    min-height: 1.2rem;
+    font-size: var(--font-size-secondary);
+    text-align: right;
+    color: var(--color-secondary-text);
+}
+
+/* Helper classes for messages */
+#secondary-display.error   { color: var(--color-error); }
+#secondary-display.memory  { color: var(--color-memory); }
+
+/* -------------------------------------------------
+   Button grid
+   ------------------------------------------------- */
+#button-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--spacing);
+    margin-top: var(--spacing);
+}
+
+/* -------------------------------------------------
+   Base button style – also exposed as .calc-button
+   ------------------------------------------------- */
+.calc-button,
+#button-grid button {
+    background: var(--color-button-bg);
+    color: var(--color-button-text);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: var(--font-size-button);
+    padding: calc(var(--spacing) * 1.2);
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+/* Specific button colours */
+#btn-add,
+#btn-subtract,
+#btn-multiply,
+#btn-divide,
+#btn-power {
+    background: var(--color-operator-bg);
+    color: var(--color-operator-text);
+}
+
+#btn-equals {
+    background: var(--color-equals-bg);
+    color: var(--color-equals-text);
+    grid-column: span 2; /* make it a bit larger */
+}
+
+#btn-clear,
+#btn-backspace {
+    background: var(--color-clear-bg);
+    color: var(--color-clear-text);
+}
+
+/* -------------------------------------------------
+   Interaction states
+   ------------------------------------------------- */
+#button-grid button:focus,
+#button-grid button:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+#button-grid button:active {
+    transform: scale(0.96);
+}
+
+/* -------------------------------------------------
+   Responsive adjustments
+   ------------------------------------------------- */
+@media (max-width: 600px) {
+    :root {
+        --font-size-display: 1.5rem;
+        --font-size-button: 1rem;
+        --spacing: 6px;
+    }
+
+    #calculator {
+        margin: 1rem;
+    }
+
+    #button-grid {
+        gap: var(--spacing);
+    }
+}

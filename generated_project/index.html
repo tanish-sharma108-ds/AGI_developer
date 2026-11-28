@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="app-header">
+            <h1>🌤️ Weather Dashboard</h1>
+            <div class="search-box">
+                <input type="text" id="search-bar" placeholder="Search for a city (e.g. London, Tokyo)...">
+                <button id="search-btn">Search</button>
+            </div>
+        </header>
+
+        <main class="dashboard-grid">
+            <section id="current-weather" class="current-section">
+                <!-- Current weather dynamically rendered here -->
+            </section>
+
+            <section id="forecast" class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <ul id="forecast-list" class="forecast-grid"></ul>
+            </section>
+
+            <section id="recent-searches" class="history-section">
+                <h2>Recent Searches</h2>
+                <ul id="search-history" class="history-list"></ul>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

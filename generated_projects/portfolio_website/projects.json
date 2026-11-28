@@ -1,0 +1,20 @@
+[
+    {
+        "projectName": "Coder Buddy",
+        "projectDescription": "Multi-agent AI development system built with LangGraph to convert natural language prompts into complete software projects.",
+        "tags": ["Python", "LangGraph", "Groq", "FastAPI"],
+        "icon": "🤖"
+    },
+    {
+        "projectName": "Weather Dashboard",
+        "projectDescription": "Sleek weather dashboard web app featuring city search, current weather metrics, 5-day forecast, and local storage.",
+        "tags": ["JavaScript", "HTML5", "CSS3", "REST API"],
+        "icon": "🌤️"
+    },
+    {
+        "projectName": "TaskBuddy",
+        "projectDescription": "Modern glassmorphism Todo application with task category filters, completion tracking, and persistent state.",
+        "tags": ["JavaScript", "CSS Glassmorphism", "LocalStorage"],
+        "icon": "✨"
+    }
+]

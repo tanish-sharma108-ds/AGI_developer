@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>⏱️ Pomodoro Timer</h1>
+        <div class="session-label" id="session-type">Focus Session</div>
+        <div class="timer-display">
+            <h1 id="timer">25:00</h1>
+        </div>
+        <div class="session-counters">
+            <p>Work Sessions: <span id="work-sessions">0</span></p>
+            <p>Break Sessions: <span id="break-sessions">0</span></p>
+        </div>
+        <div class="button-group">
+            <button id="start-stop-button" class="btn primary">Start</button>
+            <button id="reset-button" class="btn secondary">Reset</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
