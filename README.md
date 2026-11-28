@@ -118,7 +118,7 @@ Generated files are saved to `generated_projects/<project_name>/`.
 
 | Weather Dashboard | Modern Colorful Calculator |
 | --- | --- |
-| ![Weather Dashboard](resources/screenshots/weather.png) | ![Modern Colorful Calculator](resources/screenshots/calculator.png) |
+| ![Weather Dashboard](resources/screenshots/weather.jpg) | ![Modern Colorful Calculator](resources/screenshots/calculator.png) |
 
 | Pomodoro Timer App | Portfolio Website |
 | --- | --- |
